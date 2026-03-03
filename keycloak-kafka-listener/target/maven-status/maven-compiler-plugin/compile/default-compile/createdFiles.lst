@@ -1,0 +1,2 @@
+com\example\keycloak\kafka\KafkaEventListenerProvider.class
+com\example\keycloak\kafka\KafkaEventListenerProviderFactory.class
